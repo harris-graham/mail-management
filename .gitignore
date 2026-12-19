@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+*.log
+*.db
+*.exe
+.DS_Store
+playwright-report/
+test-results/
+
+# Old app, kept on disk until the migration is verified (see README)
+legacy/
